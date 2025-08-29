@@ -1,0 +1,1 @@
+# start_miner_from_github.sh
